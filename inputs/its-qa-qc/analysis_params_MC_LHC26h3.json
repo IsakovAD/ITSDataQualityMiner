@@ -1,0 +1,9 @@
+{
+  "run_list": "runs_O2_7203_LHC26h3.txt",
+  "DataType_old": "qc_async",
+  "DataType_new": "qc_mc",
+  "DataPass_old": "apass1",
+  "DataPass_new": "passMC",
+  "MCPeriod_old": " ",
+  "MCPeriod_new": " LHC26h3 "
+}

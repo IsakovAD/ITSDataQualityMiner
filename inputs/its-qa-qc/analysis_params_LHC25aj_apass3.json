@@ -1,0 +1,10 @@
+{
+  "run_list": "runs_LHC25aj_apass3.txt",
+  "DataType_old": "qc_async",
+  "DataType_new": "qc_async",
+  "DataPass_old": "apass2",
+  "DataPass_new": "apass3",
+  "MCPeriod_old": " ",
+  "MCPeriod_new": " "
+}
+

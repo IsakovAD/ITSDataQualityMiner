@@ -1,0 +1,9 @@
+{
+  "run_list": "runs_O2_7202_LHC26a5a_gp_2025_v12.txt",
+  "DataType_old": "qc_async",
+  "DataType_new": "qc_mc",
+  "DataPass_old": "apass3",
+  "DataPass_new": "passMC",
+  "MCPeriod_old": " ",
+  "MCPeriod_new": "LHC26a5a_gp_v12 "
+}
