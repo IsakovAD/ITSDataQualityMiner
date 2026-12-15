@@ -1,0 +1,9 @@
+{
+  "run_list": "devtest_LHC26a5a_gp_2025.txt",
+  "DataType_old": "qc_mc",
+  "DataType_new": "qc_mc",
+  "DataPass_old": "passMC",
+  "DataPass_new": "passMC",
+  "MCPeriod_old": "LHC26a5a_gp_2025",
+  "MCPeriod_new": "LHC26a5a_gp_2025_v10"
+}
